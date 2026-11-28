@@ -1,0 +1,7 @@
+# Python 3.13
+pandas
+numpy
+scikit-learn
+matplotlib
+threadpoolctl
+ipykernel
