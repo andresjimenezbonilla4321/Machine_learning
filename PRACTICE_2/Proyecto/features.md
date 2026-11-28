@@ -1,8 +1,8 @@
 # `features.md` — typed feature register
 
 **Team:** Andres, Gonzalo, Fernando, Manuel, Diego  
-**Milestone:** cumulative through P3  
-**Date:** 2026-10-20
+**Milestone:** cumulative through P4  
+**Date:** 2026-11-22
 
 ## Frozen basis
 
@@ -52,3 +52,13 @@ The predictive-information basis remains frozen from Practice 2. Practice 3 intr
 | 2026-11-09 | P3 | storage | StandardScaler on the five numeric predictors | training-fold mean removal and standard-deviation scaling | puts numeric coefficients on a common one-standard-deviation scale | representation transformation | primary |
 
 No derived predictive information is added in Practice 3. `row_id`, grouping metadata and `fold_id` remain excluded from estimator inputs.
+
+## Practice 4 — 2026-11-21 (addendum; original P2 entries preserved)
+
+| Date | Milestone | Challenge | Feature | Definition | Motivation | Kind | Route |
+|---|---|---|---|---|---|---|---|
+| 2026-11-21 | P4 | cyber | full one-hot of `proto`, `service`, `conn_state` | keep all category indicator levels | tree split representation without dropping levels | representation transformation | primary |
+| 2026-11-21 | P4 | cyber | retained `log1p` on eight numeric features | monotone transform carried from P2, without standard scaling | respect frozen numeric representation while excluding unnecessary tree scaling | representation transformation | primary |
+| 2026-11-21 | P4 | storage | full one-hot of four nominal features | keep all levels; raw numeric features | tree representation without standard scaling | representation transformation | primary |
+
+No new derived predictive features are introduced in P4.
