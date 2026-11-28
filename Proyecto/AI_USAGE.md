@@ -15,11 +15,9 @@
 | ------------------ | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
 | Claude (Anthropic) | Explanation of the Practice 3 notebook code and Markdown for study and defence preparation. | No direct file modification recorded in the supplied disclosure template. | Explanations were checked against the Practice 3 statement and notebook outputs. |
 
-## Practice 4 — 2026-11-21 to 2026-11-22
+## Practice 4
 
-| Tool / service     | Purpose                                                                                     | Files / sections affected                                                 | How the output was checked                                                       |
-| ------------------ | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
-| Claude (Anthropic) | Explanation of the Practice 3 notebook code and Markdown for study and defence preparation. | No direct file modification recorded in the supplied disclosure template. | Explanations were checked against the Practice 3 statement and notebook outputs. |
+_Not yet completed._
 
 ## Practice 5
 
